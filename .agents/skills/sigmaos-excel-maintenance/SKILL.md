@@ -1,6 +1,6 @@
 ---
 name: sigmaos-excel-maintenance
-description: Maintain SigmaOS-excel (sigmaos): Spreadsheet application launcher (libreoffice/localc/gnumeric).
+description: "Maintain SigmaOS-excel (sigmaos): Spreadsheet application launcher (libreoffice/localc/gnumeric)."
 ---
 
 # SigmaOS-excel Maintenance & Parity Skill
