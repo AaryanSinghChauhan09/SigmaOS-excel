@@ -7,6 +7,17 @@
 - **Tests:** `tests/` present
 - **Provides:** `excel_launcher`
 
+## CLI
+
+```
+sigmaos-excel — SigmaOS spreadsheet application launcher
+
+Usage: sigmaos-excel [app-args...]
+
+Candidates (first available wins): libreoffice:localc:gnumeric:ssconvert
+Set SIGMAOS_EXCEL_APPS="app1:app2" to override.
+```
+
 ## Next milestone
 
 desktop integration
