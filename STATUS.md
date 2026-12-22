@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  excel_launcher
+- Provides:  `excel_launcher`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
