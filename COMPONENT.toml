@@ -8,6 +8,7 @@ kind = "cli_tool"
 version = "0.1.0"
 format = "source"
 id = "sigmaos-excel"
+language = "shell"
 license = "GPL-3.0-or-later"
 description = "Spreadsheet application launcher (libreoffice/localc/gnumeric)."
 
